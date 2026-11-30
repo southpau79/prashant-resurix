@@ -1,0 +1,13 @@
+{
+  "name": "prashant-board-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Executive Board Profile & SEBI (LODR) Skill Matrix for Dr. Prashant Upadhyaya, CMC®",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.99.0"
+  }
+}
