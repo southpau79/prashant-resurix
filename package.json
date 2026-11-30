@@ -4,6 +4,7 @@
   "private": true,
   "description": "Executive Board Profile & SEBI (LODR) Skill Matrix for Dr. Prashant Upadhyaya, CMC®",
   "scripts": {
+    "build": "echo 'Static assets ready'",
     "dev": "wrangler dev",
     "deploy": "wrangler deploy"
   },
