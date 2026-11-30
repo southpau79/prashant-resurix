@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "prashant-resurix-board",
+  "name": "odd-meadow-12c6",
   "main": "src/index.js",
   "compatibility_date": "2026-11-01",
   "assets": {
